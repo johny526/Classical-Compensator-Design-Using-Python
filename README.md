@@ -1,121 +1,116 @@
-# Classical-Compensator-Design-Using-Python
-Design and analysis of classical control systems with a focus on lag compensator design using Python Control Systems Library.
+# Classical Compensator Design and Analysis Using Python
 
 ## 1. Project Overview
 
-This project focuses on the design, modelling and analysis of classical compensators using Python and the Python Control Systems Library.
+This project focuses on the analysis and design of classical compensators for feedback control systems using Python.
 
-The main objective is to investigate the performance of uncompensated and compensated control systems through mathematical modelling, numerical simulation and graphical analysis.
+The primary objective is to study the effect of compensator design on system stability, transient response, and steady-state performance through mathematical analysis, numerical computation, and graphical simulation.
 
-The completed exercises primarily focus on lag compensator design, parameter selection, frequency-domain analysis, stability evaluation and closed-loop response analysis.
+The current implementation concentrates on **Lag Compensator Design and Analysis**.
 
 ## 2. Project Objectives
 
-The major objectives of this project are:
+- Understand the fundamental concepts of classical compensator design.
+- Develop transfer functions of compensated control systems.
+- Analyze poles and zeros using pole-zero plots.
+- Study frequency-domain characteristics using Bode plots.
+- Investigate closed-loop performance using step response analysis.
+- Evaluate stability using gain margin and phase margin.
+- Compare compensated and uncompensated system performance.
+- Calculate important time-domain specifications such as rise time, settling time, and percentage overshoot.
 
-- To develop transfer-function models of control systems.
-- To understand the principles of classical compensation.
-- To design lag compensators based on steady-state error specifications.
-- To investigate the effect of compensator parameters on system performance.
-- To analyse pole-zero locations of compensated systems.
-- To study open-loop frequency response using Bode plots.
-- To evaluate gain margin and phase margin.
-- To compare compensated and uncompensated closed-loop step responses.
-- To examine improvements in steady-state accuracy.
+## 3. Compensator Studied
 
-## 3. Project Implementation
+### Lag Compensator
 
-The project is implemented using Python programming and the Python Control Systems Library.
+The project implements lag compensator design and analysis.
 
-The implementation involves:
+A typical lag compensator transfer function is:
 
-- Defining uncompensated plant transfer functions.
-- Calculating compensator parameters.
-- Constructing lag compensator transfer functions.
-- Developing compensated open-loop and closed-loop systems.
-- Performing pole-zero analysis.
-- Generating Bode magnitude and phase plots.
-- Simulating unit step responses.
-- Calculating stability margins and steady-state error constants.
-- Comparing system performance under different design conditions.
+Gc(s) = (s + z) / (s + p)
 
-## 4. Project Structure
+where p is smaller than z for a conventional lag compensator.
 
-The project is organized into the following folders:
+The study includes:
+
+- Transfer function development.
+- Pole and zero locations.
+- Selection of compensator parameters.
+- Bode plot analysis.
+- Closed-loop step response.
+- Stability margin calculations.
+- Performance comparison for different compensator parameters.
+
+## 4. Tools and Technologies
+
+- Python
+- NumPy
+- Matplotlib
+- Python Control Systems Library (python-control)
+- SciPy
+
+## 5. Analysis and Simulation
+
+The Python programs developed in this project are used to investigate:
+
+- Transfer function representation.
+- Pole-zero analysis.
+- Bode magnitude and phase response.
+- Closed-loop step response.
+- Transient performance specifications.
+- Gain margin and phase margin.
+- Comparative analysis of compensated and uncompensated systems.
+
+## 6. Repository Structure
 
 ```text
 Classical-Compensator-Design-Using-Python/
 │
 ├── Codes/
-│   └── Python source files
+│   ├── Python source files
+│   └── README.md
 │
 ├── Documentation/
 │   └── README.md
 │
 ├── Outputs/
-│   └── Simulation graphs and plots
+│   └── README.md
 │
-├── .gitignore
+├── README.md
 ├── LICENSE
-└── README.md
+└── .gitignore
 ```
 
-### Codes
+## 7. Learning Outcomes
 
-Contains Python programs developed for compensator design, transfer-function modelling, simulation and control-system analysis.
+Through this project, practical experience is gained in:
 
-### Documentation
+- Classical control system analysis.
+- Lag compensator design.
+- Frequency-domain analysis.
+- Time-domain performance evaluation.
+- Stability analysis.
+- Python-based engineering simulation.
 
-Contains project documentation, explanations, design procedures and analysis of the implemented exercises.
+## 8. Future Scope
 
-### Outputs
-
-Contains graphical results generated during simulation, including pole-zero plots, Bode plots and closed-loop step responses.
-## 5. System Analysis
-
-The project uses transfer-function modelling and computational techniques to investigate the behaviour of uncompensated and lag-compensated control systems.
-
-The analysis includes:
-
-- Modelling of uncompensated and compensated open-loop systems.
-- Design of lag compensators using steady-state error specifications.
-- Calculation of compensator parameters.
-- Pole-zero location analysis.
-- Open-loop Bode magnitude and phase response.
-- Closed-loop unit step response.
-- Comparison of compensated and uncompensated systems.
-- Stability margin analysis (Gain Margin and Phase Margin).
-- Steady-state error analysis.
-- Investigation of the effect of different compensator parameter values.
-
-## 6. Python Libraries
-
-The following Python libraries are used:
-
-```python
-import numpy as np
-import matplotlib.pyplot as plt
-import control as ct
-```
-
-- NumPy – Numerical computations.
-- Matplotlib – Plotting and visualization.
-- Python Control Systems Library – Transfer-function modelling, frequency response, stability analysis and time-domain simulation.
-
-## 7. Future Development
-
-Possible extensions of this project include:
+The project can be extended to include:
 
 - Lead compensator design and analysis.
-- Lag-Lead compensator design and analysis.
-- Root-locus-based compensator design.
-- Comparative performance analysis of Lead, Lag and Lag-Lead compensators.
-- Comparison of classical compensators with PID controllers.
+- Lag-Lead compensator design.
+- Root locus-based compensator design.
+- Comparative evaluation of classical compensators and PID controllers.
 
-## 8. Conclusion
+## 9. Author
 
-This project demonstrates the application of Python-based computational tools for classical control-system analysis and lag compensator design.
+**Johnykutty K. S.**
 
-Through a series of exercises, the project provides practical experience in transfer-function modelling, compensator parameter selection, pole-zero analysis, frequency-domain analysis, stability evaluation, steady-state error improvement and closed-loop time-domain simulation.
+Electronics and Communication Engineering | Medical Electronics
 
-The results illustrate how lag compensation can improve steady-state accuracy while maintaining the overall stability of a control system.
+Areas of Interest:
+- Control Systems
+- Signal Processing
+- Python-Based Engineering Simulation
+- Electronics Engineering
+
+GitHub: https://github.com/johny526

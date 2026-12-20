@@ -1,6 +1,5 @@
 # Classical-Compensator-Design-Using-Python
-"Design and analysis of classical control systems with a focus on lag compensator design using Python Control Systems Library."
-# Classical Compensator Design Using Python
+Design and analysis of classical control systems with a focus on lag compensator design using Python Control Systems Library.
 
 ## 1. Project Overview
 

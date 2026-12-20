@@ -62,6 +62,7 @@ The Python programs developed in this project are used to investigate:
 - Comparative analysis of compensated and uncompensated systems.
 
 ## 6. Repository Structure
+```text
 Classical-Compensator-Design-Using-Python/
 │
 ├── Codes/
@@ -77,6 +78,7 @@ Classical-Compensator-Design-Using-Python/
 ├── README.md
 ├── LICENSE
 └── .gitignore
+```
 
 
 ## 7. Learning Outcomes

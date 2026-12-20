@@ -65,20 +65,14 @@ The Python programs developed in this project are used to investigate:
 Classical-Compensator-Design-Using-Python/
 │
 ├── Codes/
-│   ├── README.md
-│   ├── compensator_1.py
-│   ├── compensator_stage1_exercise2.py
-│   ├── compensator_stage1_exercise3.py
-│   ├── compensator_stage2_exercise*.py
-│   ├── compensator_stage3_exercise*.py
-│   └── lagcompensator_exercise*.py
+│   └── Python source files
 │
 ├── Documentation/
 │   └── README.md
 │
 ├── Outputs/
 │   ├── README.md
-│   └── Lag compensator simulation graphs (.png)
+│   └── Lag compensator simulation graphs
 │
 ├── README.md
 ├── LICENSE

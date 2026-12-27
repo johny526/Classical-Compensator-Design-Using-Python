@@ -9,3 +9,16 @@ The outputs include:
 - Closed-loop step response plots.
 - Comparative performance plots.
 - Stability analysis graphs.
+## Lead Compensator – Stage 5
+
+The following simulation results illustrate the performance
+of the designed lead compensator.
+
+### Bode Plot
+![Bode Plot](lead_stage5_bode_plot.png)
+
+### Root Locus
+![Root Locus](lead_stage5_root_locus.png)
+
+### Step Response Comparison
+![Step Response](lead_stage5_step_response.png)

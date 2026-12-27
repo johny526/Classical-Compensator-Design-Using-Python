@@ -4,19 +4,26 @@ This folder contains the Python programs developed for the Classical Compensator
 
 ## 1. Project Implementation
 
-The current implementation focuses on Lag Compensator Design and Analysis using the Python Control Systems Library.
+The current implementation includes:
+
+- Lag Compensator Design and Analysis.
+- Lead Compensator Design and Analysis.
+
+The programs are developed using Python and the Python Control Systems Library.
 
 ## 2. Program Categories
 
 The source files are organized into stages and exercises covering:
 
 - Fundamental concepts of classical compensator design.
-- Lag compensator transfer function development.
+- Transfer function development.
 - Pole-zero analysis.
 - Bode magnitude and phase response.
+- Root locus analysis.
 - Closed-loop step response analysis.
 - Stability margin calculations.
-- Performance comparison for different lag compensator parameters.
+- Performance comparison of compensated and uncompensated systems.
+- Performance comparison for different compensator parameters.
 
 ## 3. Software Requirements
 
@@ -37,4 +44,7 @@ The programs use the following Python libraries:
 
 ## 5. Future Development
 
-Lead compensator and Lag-Lead compensator design will be considered as future extensions of this project.
+- Lag-Lead compensator design and analysis.
+- Comparison of Lead, Lag and Lag-Lead compensators.
+- Root locus-based compensator design.
+- Comparison of compensator performance with PID controllers.

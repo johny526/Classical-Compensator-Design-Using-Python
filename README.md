@@ -2,11 +2,15 @@
 
 ## 1. Project Overview
 
-This project focuses on the analysis and design of classical compensators for feedback control systems using Python.
+This project focuses on the design, analysis, and simulation of classical compensators for feedback control systems using Python.
 
-The primary objective is to study the effect of compensator design on system stability, transient response, frequency response, and steady-state performance through mathematical analysis, numerical computation, and graphical simulation.
+The primary objective is to investigate the effect of compensator design on system stability, transient response, frequency response, and steady-state performance.
 
-The current project implements the design and analysis of a Lag Compensator.
+The project includes the implementation of three classical compensators:
+
+- Lag Compensator
+- Lead Compensator
+- Lag-Lead Compensator
 
 The Python simulation programs are used to analyze transfer functions, pole-zero locations, Bode plots, root locus plots, closed-loop step responses, and stability margins.
 
@@ -21,24 +25,26 @@ The performance of compensated and uncompensated control systems is evaluated us
 - Investigate closed-loop performance using step response analysis.
 - Evaluate stability using gain margin and phase margin.
 - Compare compensated and uncompensated system performance.
-- Calculate important time-domain specifications such as rise time, settling time, and percentage overshoot.
-- Study the effect of compensator parameters on system performance.
+- Calculate rise time, settling time, and percentage overshoot.
+- Study the effects of Lag, Lead, and Lag-Lead compensators on system performance.
 
-## 3. Compensator Studied
+## 3. Compensators Studied
 
-### Lag Compensator
+### 3.1 Lag Compensator
 
-The project implements lag compensator design and analysis.
+The Lag compensator is used to improve steady-state accuracy by increasing low-frequency loop gain.
 
-A typical lag compensator transfer function is:
+A typical Lag compensator transfer function is:
 
 ```text
-Gc(s) = (s + z) / (s + p)
+Gc(s) = K(s + z)/(s + p)
 ```
 
-where 0 < p < z for a conventional lag compensator.
+where:
 
-A lag compensator increases the low-frequency gain and helps improve the steady-state accuracy of a control system. Depending on its design parameters, it may also influence transient response and stability margins.
+```text
+0 < p < z
+```
 
 The study includes:
 
@@ -50,13 +56,66 @@ The study includes:
 - Stability margin calculations.
 - Performance comparison for different compensator parameters.
 
+### 3.2 Lead Compensator
+
+The Lead compensator is used to improve transient response and increase the phase margin of a feedback control system.
+
+A typical Lead compensator transfer function is:
+
+```text
+Gc(s) = K(s + z)/(s + p)
+```
+
+where:
+
+```text
+0 < z < p
+```
+
+The study includes:
+
+- Lead compensator transfer function development.
+- Pole-zero analysis.
+- Frequency response analysis.
+- Bode plot analysis.
+- Root locus analysis.
+- Closed-loop step response.
+- Evaluation of stability margins.
+- Performance comparison between compensated and uncompensated systems.
+
+Five stages of Lead compensator implementation are included in the Codes folder.
+
+### 3.3 Lag-Lead Compensator
+
+The Lag-Lead compensator combines the advantages of Lag and Lead compensation.
+
+The Lag section primarily improves steady-state accuracy, while the Lead section improves transient response and relative stability.
+
+A typical Lag-Lead compensator transfer function is:
+
+```text
+Gc(s) = K[(s + z1)(s + z2)]/[(s + p1)(s + p2)]
+```
+
+The study includes:
+
+- Lag-Lead compensator transfer function development.
+- Pole-zero analysis.
+- Bode magnitude and phase response.
+- Closed-loop step response.
+- Gain margin and phase margin calculations.
+- Stability analysis.
+- Comparison of compensated and uncompensated system performance.
+
+Four stages of Lag-Lead compensator implementation are included in the Codes folder.
+
 ## 4. Tools and Technologies
 
 - Python
 - NumPy
+- SciPy
 - Matplotlib
 - Python Control Systems Library (python-control)
-- SciPy
 
 ## 5. Analysis and Simulation
 
@@ -71,52 +130,106 @@ The Python programs developed in this project are used to investigate:
 - Gain margin and phase margin.
 - Comparative analysis of compensated and uncompensated systems.
 
-## 6. Repository Structure
+## 6. Simulation Results
+
+The Outputs folder contains simulation graphs for the three compensators.
+
+### Lag Compensator
+
+Multiple simulation graphs are included for Lag compensator exercises.
+
+### Lead Compensator
+
+- Bode plot
+- Root locus plot
+- Closed-loop step response
+
+### Lag-Lead Compensator
+
+- Pole-zero plot
+- Bode plot
+- Closed-loop step response
+
+## 7. Repository Structure
 
 ```text
 Classical-Compensator-Design-Using-Python/
-|
+│
 ├── Codes/
-│   └── Python source files
-|
+│   ├── Lag compensator Python programs
+│   ├── Lead compensator Python programs
+│   ├── Lag-Lead compensator Python programs
+│   └── README.md
+│
 ├── Documentation/
 │   └── README.md
-|
+│
 ├── Outputs/
-│   ├── README.md
-│   └── Lag compensator simulation graphs
-|
+│   ├── Lag compensator simulation graphs
+│   ├── Lead compensator simulation graphs
+│   ├── Lag-Lead compensator simulation graphs
+│   └── README.md
+│
 ├── README.md
 ├── LICENSE
 └── .gitignore
 ```
 
-## 7. Learning Outcomes
+## 8. Project Folders
+
+- [Python Source Codes](Codes/)
+- [Simulation Outputs](Outputs/)
+- [Project Documentation](Documentation/)
+
+## 9. How to Run the Programs
+
+### Install Required Libraries
+
+Install the required Python libraries using pip:
+
+```bash
+pip install numpy scipy matplotlib control
+```
+
+### Run a Python Program
+
+Navigate to the Codes folder and execute the required Python program.
+
+Example:
+
+```bash
+python lead_compensator_stage5.py
+```
+
+Similarly, individual Lag and Lag-Lead compensator programs can be executed using Python.
+
+## 10. Learning Outcomes
 
 Through this project, practical experience is gained in:
 
 - Classical control system analysis.
 - Lag compensator design.
-- Transfer function development.
-- Pole-zero analysis.
+- Lead compensator design.
+- Lag-Lead compensator design.
 - Frequency-domain analysis.
 - Time-domain performance evaluation.
-- Stability analysis.
+- Root locus analysis.
+- Stability margin analysis.
 - Python-based engineering simulation.
-- Comparative analysis of compensated and uncompensated control systems.
+- Engineering problem solving using computational tools.
 
-## 8. Future Scope
+## 11. Future Scope
 
 The project can be extended to include:
 
-- Lead compensator design and analysis.
-- Lag-Lead compensator design.
 - Root locus-based compensator design.
+- Comparative evaluation of Lag, Lead, and Lag-Lead compensators.
 - Comparative evaluation of classical compensators and PID controllers.
-- Automated compensator parameter selection.
-- Optimization of transient and steady-state performance.
+- Automated compensator design using Python.
+- MATLAB and Simulink implementation.
+- State-space controller design.
 
-## 9. Author
+## 12. Author
 
 **Johnykutty K. S.**
 

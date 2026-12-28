@@ -22,3 +22,44 @@ of the designed lead compensator.
 
 ### Step Response Comparison
 ![Step Response](lead_stage5_step_response.png)
+## Lag-Lead Compensator Design and Analysis
+
+### Stage 1: Pole-Zero Analysis
+
+The pole-zero plot illustrates the location of the poles and zeros of the designed lag-lead compensator.
+
+![Lag-Lead Compensator Pole-Zero Plot](lag_lead_compensator_pole_zero_plot.png)
+
+### Stage 2: Frequency Response Analysis
+
+The Bode plot compares the frequency responses of the lead compensator, lag compensator, lag-lead compensator, uncompensated plant and compensated open-loop system.
+
+![Lag-Lead Compensator Bode Plot](lag_lead_compensator_bode_plot.png)
+
+### Stage 3: Closed-Loop Step Response
+
+The step response compares the transient and steady-state performance of the compensated and uncompensated closed-loop systems.
+
+![Lag-Lead Compensator Step Response](lag_lead_compensator_step_response.png)
+
+| Performance Parameter | Uncompensated | Lag-Lead Compensated |
+|---|---:|---:|
+| Rise Time (s) | 2.661 | 3.861 |
+| Settling Time (s) | 12.362 | 20.184 |
+| Peak Time (s) | 6.081 | 10.222 |
+| Overshoot (%) | 14.462 | 22.155 |
+| Steady-State Error | 1.47e-14 | 1.14e-07 |
+
+For the selected compensator parameters, the compensated system exhibits slower transient response and higher overshoot. Both systems achieve nearly zero steady-state error.
+
+### Stage 4: Stability Margin Analysis
+
+| Parameter | Uncompensated | Lag-Lead Compensated |
+|---|---:|---:|
+| Gain Margin | 6.0000 | 21.2813 |
+| Gain Margin (dB) | 15.5630 | 26.5600 |
+| Phase Margin (degrees) | 53.4108 | 52.8607 |
+| Phase Crossover Frequency (rad/s) | 1.4142 | 2.6648 |
+| Gain Crossover Frequency (rad/s) | 0.4457 | 0.2941 |
+
+The lag-lead compensator increases the gain margin while maintaining a similar phase margin. The reduced gain crossover frequency is consistent with the slower transient response observed in the step response.
